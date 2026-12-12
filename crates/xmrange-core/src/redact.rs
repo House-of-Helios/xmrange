@@ -160,7 +160,7 @@ mod tests {
         for keep in [
             "accepted (93/0) diff 45401 (104 ms)",
             "speed 10s/60s/15m 1826.6 1855.7 n/a H/s",
-            "XMRig/6.26.0-mo5 clang/17.0.0",
+            "XMRig/6.27.0-mo1 clang/17.0.0",
             "1.2.3.4.5 is not an address",
             "1234.2.3.4 neither",
             "°F 131 · ünïcode ✓",

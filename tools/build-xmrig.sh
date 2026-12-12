@@ -2,7 +2,7 @@
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 SRC="$ROOT/vendor/xmrig-mo"
-PIN="0ce9664d3f540b72624e3733a592ddfdf02662a5"
+PIN="419d1302a9a1fc17939ac65e3fe15adc1ca94d1d"
 PATCH="$ROOT/patches/xmrig-mo-xmrange.patch"
 
 if [ ! -d "$SRC/.git" ]; then

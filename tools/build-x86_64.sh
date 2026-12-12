@@ -57,7 +57,7 @@ deps_xmrig() {
 build_xmrig() {
   local SRC="$ROOT/vendor/xmrig-mo" PATCH="$ROOT/patches/xmrig-mo-xmrange.patch"
   [ -d "$SRC/.git" ] || { echo "vendor/xmrig-mo missing: run tools/build-xmrig.sh first" >&2; exit 1; }
-  [ "$(git -C "$SRC" rev-parse HEAD)" = "0ce9664d3f540b72624e3733a592ddfdf02662a5" ] || { echo "xmrig-mo is not at the pin" >&2; exit 1; }
+  [ "$(git -C "$SRC" rev-parse HEAD)" = "419d1302a9a1fc17939ac65e3fe15adc1ca94d1d" ] || { echo "xmrig-mo is not at the pin" >&2; exit 1; }
   git -C "$SRC" apply --reverse --check "$PATCH" 2>/dev/null || { echo "xmrig-mo patches not applied: run tools/build-xmrig.sh" >&2; exit 1; }
   deps_xmrig
   cmake -S "$SRC" -B "$SRC/build-x86_64" -DCMAKE_BUILD_TYPE=Release -DCMAKE_SYSTEM_NAME=Darwin \
